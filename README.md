@@ -63,6 +63,7 @@ NOTE: Remember to add your port in the URL if it's not 80 by default.
 
 ## Step 6.
 Once overleaf is running properly, we have to install all the import packages (e.g. \usepackage(graphicx)). Inside your light version vm, run those 2 commands:
+
 NOTE: *scheme-full* means it'll install all the latex packages and takes around 4GB to 5GB.
 ```sh
 sudo docker exec -it sharelatex bash
