@@ -47,7 +47,7 @@ Set SIBLING_CONTAINERS_ENABLED to false. You can also change the port number if 
 ```cmd
 nano config/overleaf.rc
 ```
-Press **CTRL+X** to save the file, and **CTRL+X** to exit.
+Press **CTRL+S** to save the file, and **CTRL+X** to exit.
 
 ## Step 5.
 
